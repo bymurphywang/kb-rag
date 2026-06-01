@@ -1,0 +1,44 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Vector database / runtime artifacts
+data/chroma/**
+!data/chroma/.gitkeep
+data/processed/**
+!data/processed/.gitkeep
+
+# Source documents (PDF)
+*.pdf
+
+# OS / editor
+.DS_Store
+
+# CodeGraph 本地索引
+.codegraph/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Test / lint / type-check
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Cursor 本機／專案規則（不上傳 GitHub）
+.cursor/
