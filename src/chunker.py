@@ -1,10 +1,37 @@
-"""文字切塊模組：將頁面內容切成可向量化的 chunk。"""
+"""文字切塊模組：將頁面內容切成可向量化的 chunk。
+
+切塊改用 LangChain 的 `RecursiveCharacterTextSplitter`，優先沿著
+段落 → 句子 → 詞的邊界切，避免把完整語意單位從中間硬切斷。
+"""
 
 from __future__ import annotations
 
 from typing import TypedDict
 
+from langchain_text_splitters import RecursiveCharacterTextSplitter
+
 from kb_rag.config import CHUNK_OVERLAP, CHUNK_SIZE
+
+
+# 中英混雜文件的切割優先序：先試段落與換行，再退到中英文句末標點，
+# 最後才退到逗號、空白與單一字元。上游已將換行壓成空白，因此句末
+# 標點是實際發揮作用的主要邊界。
+_SEPARATORS: list[str] = [
+    "\n\n",
+    "\n",
+    "。",
+    "！",
+    "？",
+    "；",
+    ". ",
+    "! ",
+    "? ",
+    "; ",
+    "，",
+    ", ",
+    " ",
+    "",
+]
 
 
 class ChunkedDocument(TypedDict):
@@ -44,9 +71,17 @@ def chunk_extracted_pages(
     if chunk_overlap >= chunk_size:
         raise ValueError("chunk_overlap 必須小於 chunk_size")
 
-    step = chunk_size - chunk_overlap
+    splitter = RecursiveCharacterTextSplitter(
+        chunk_size=chunk_size,
+        chunk_overlap=chunk_overlap,
+        separators=_SEPARATORS,
+        length_function=len,
+        keep_separator="end",  # 句末標點留在前一塊結尾，chunk 不以孤立標點開頭
+    )
+
     all_chunks: list[ChunkedDocument] = []
 
+    # 逐頁切塊：chunk 不跨頁，確保 [來源 N] 的頁碼精準可追溯。
     for page in pages:
         text = _normalize_text(str(page.get("text", "")))
         if not text:
@@ -57,8 +92,8 @@ def chunk_extracted_pages(
         extract_method = str(page.get("extract_method", "unknown"))
 
         chunk_idx = 0
-        for start in range(0, len(text), step):
-            chunk_text = text[start : start + chunk_size].strip()
+        for piece in splitter.split_text(text):
+            chunk_text = piece.strip()
             if not chunk_text:
                 continue
 

@@ -29,5 +29,15 @@ COLLECTION_NAME: str = "kb_rag_docs"
 # 檢索設定
 RETRIEVAL_TOP_K: int = 5
 
+# 重排序（rerank）設定
+# 先檢索較多候選，再用 LLM（gemma3:4b）依相關度重排，最後取 RETRIEVAL_TOP_K 段。
+RERANK_ENABLED: bool = True
+RERANK_CANDIDATE_K: int = 10
+
+# 檢索相關度門檻：最佳相似度低於此值時，直接回覆找不到，不進重排與生成。
+# 依實測，切題問題最佳相似度約 0.63 以上、離題問題約 0.46~0.52，
+# 0.55 落在兩者之間，可擋掉離題問題又不誤殺正常問題。設為 0 即停用此門檻。
+RETRIEVAL_MIN_SIMILARITY: float = 0.55
+
 # PDF 抽取策略參數（後續實作會用到）
 MIN_TEXT_LENGTH_FOR_DIRECT_EXTRACTION: int = 40

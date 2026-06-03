@@ -36,6 +36,11 @@ def _parse_args() -> argparse.Namespace:
         default=COLLECTION_NAME,
         help="ChromaDB collection 名稱",
     )
+    parser.add_argument(
+        "--no-rerank",
+        action="store_true",
+        help="關閉 LLM 重排序（僅用向量檢索順序），方便對照效果",
+    )
     return parser.parse_args()
 
 
@@ -52,7 +57,7 @@ def main() -> None:
         raise ValueError("--top-k 必須 > 0")
 
     engine = RAGEngine(collection_name=args.collection_name)
-    result = engine.answer(query=args.query, k=args.top_k)
+    result = engine.answer(query=args.query, k=args.top_k, rerank=not args.no_rerank)
 
     print("=== RAG 測試結果 ===")
     print(f"問題：{args.query}")
@@ -90,7 +95,9 @@ def main() -> None:
     print("")
 
     print("【耗時】")
+    print(f"- 重排序: {'開啟' if not args.no_rerank else '關閉'}")
     print(f"- 檢索耗時: {result['retrieval_time_sec']:.3f} 秒")
+    print(f"- 重排耗時: {result['rerank_time_sec']:.3f} 秒")
     print(f"- 生成耗時: {result['generation_time_sec']:.3f} 秒")
 
 

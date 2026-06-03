@@ -57,6 +57,12 @@ def main() -> None:
             step=1,
         )
 
+        use_rerank = st.checkbox(
+            "啟用 LLM 重排序（rerank）",
+            value=True,
+            help="先檢索較多候選，再用 gemma3:4b 依相關度重排，取前 top-k 段。",
+        )
+
         st.subheader("文件清單")
         pdf_files = list_pdf_files()
         if not pdf_files:
@@ -91,14 +97,15 @@ def main() -> None:
 
         engine = get_engine(COLLECTION_NAME)
         with st.spinner("檢索與生成中..."):
-            result = engine.answer(query=query, k=top_k)
+            result = engine.answer(query=query, k=top_k, rerank=use_rerank)
 
         st.subheader("回答")
         st.write(result["answer"])
 
-        col1, col2 = st.columns(2)
+        col1, col2, col3 = st.columns(3)
         col1.metric("檢索耗時", f"{result['retrieval_time_sec']:.3f} 秒")
-        col2.metric("生成耗時", f"{result['generation_time_sec']:.3f} 秒")
+        col2.metric("重排耗時", f"{result['rerank_time_sec']:.3f} 秒")
+        col3.metric("生成耗時", f"{result['generation_time_sec']:.3f} 秒")
 
         st.subheader("來源區")
         if not result["sources"]:
