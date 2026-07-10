@@ -1,0 +1,51 @@
+# 一鍵啟動：Ollama + REST API + Streamlit UI
+#
+#   docker compose up -d --build
+#   docker compose exec ollama ollama pull gemma3:4b
+#   docker compose exec ollama ollama pull bge-m3
+#   docker compose exec api uv run --no-sync scripts/build_index.py --reset
+#
+# UI:  http://localhost:8501   API 文件: http://localhost:8000/docs
+services:
+  ollama:
+    image: ollama/ollama:latest
+    volumes:
+      - ollama_models:/root/.ollama
+    ports:
+      - "11434:11434"
+
+  api:
+    build: .
+    environment:
+      OLLAMA_BASE_URL: http://ollama:11434
+    volumes:
+      - ./data:/app/data # PDF 與向量索引存主機端，重建容器不遺失
+    ports:
+      - "8000:8000"
+    depends_on:
+      - ollama
+
+  ui:
+    build: .
+    command:
+      [
+        "uv",
+        "run",
+        "--no-sync",
+        "streamlit",
+        "run",
+        "app.py",
+        "--server.address",
+        "0.0.0.0",
+      ]
+    environment:
+      OLLAMA_BASE_URL: http://ollama:11434
+    volumes:
+      - ./data:/app/data
+    ports:
+      - "8501:8501"
+    depends_on:
+      - ollama
+
+volumes:
+  ollama_models:

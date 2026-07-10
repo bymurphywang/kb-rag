@@ -1,0 +1,11 @@
+.git
+.venv
+.codegraph
+.cursor
+__pycache__
+**/__pycache__
+.pytest_cache
+.DS_Store
+**/.DS_Store
+data/
+eval/results/
