@@ -14,7 +14,6 @@ PROJECT_ROOT: Path = Path(__file__).resolve().parents[2]
 DATA_DIR: Path = PROJECT_ROOT / "data"
 PDF_DIR: Path = DATA_DIR / "pdfs"
 VECTOR_DB_DIR: Path = DATA_DIR / "chroma"
-PROCESSED_DATA_DIR: Path = DATA_DIR / "processed"
 
 # 模型設定（Ollama）
 LLM_MODEL_NAME: str = "gemma3:4b"
