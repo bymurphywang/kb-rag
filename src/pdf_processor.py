@@ -17,6 +17,18 @@ from rapidocr_onnxruntime import RapidOCR
 from kb_rag.config import MIN_TEXT_LENGTH_FOR_DIRECT_EXTRACTION
 
 
+# OCR 引擎載入 ONNX 模型的成本高，採 lazy singleton：
+# 第一次真的遇到需要 OCR 的頁面才初始化，且跨多份 PDF 共用。
+_OCR_ENGINE: RapidOCR | None = None
+
+
+def _get_ocr_engine() -> RapidOCR:
+    global _OCR_ENGINE
+    if _OCR_ENGINE is None:
+        _OCR_ENGINE = RapidOCR()
+    return _OCR_ENGINE
+
+
 class ExtractedPage(TypedDict):
     """單頁抽取結果。"""
 
@@ -31,8 +43,9 @@ def _normalize_text(text: str) -> str:
     return " ".join(text.split())
 
 
-def _extract_text_with_ocr(page: fitz.Page, ocr_engine: RapidOCR) -> str:
+def _extract_text_with_ocr(page: fitz.Page) -> str:
     """將頁面轉為影像後執行 OCR。"""
+    ocr_engine = _get_ocr_engine()
     # 提高解析度可改善掃描檔的 OCR 辨識率
     pix = page.get_pixmap(matrix=fitz.Matrix(2.0, 2.0), alpha=False)
 
@@ -77,7 +90,6 @@ def extract_pdf_pages(
     if path.suffix.lower() != ".pdf":
         raise ValueError(f"檔案不是 PDF：{path}")
 
-    ocr_engine = RapidOCR()
     results: list[ExtractedPage] = []
 
     with fitz.open(path.as_posix()) as doc:
@@ -89,7 +101,7 @@ def extract_pdf_pages(
                 final_text = direct_text
                 method = "pymupdf"
             else:
-                ocr_text = _extract_text_with_ocr(page, ocr_engine)
+                ocr_text = _extract_text_with_ocr(page)
                 # 低文字量頁面一律標記為 OCR 路徑；若 OCR 無結果則保留直接抽取文字兜底
                 final_text = ocr_text or direct_text
                 method = "rapidocr"
