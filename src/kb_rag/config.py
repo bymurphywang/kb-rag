@@ -3,6 +3,7 @@
 將會影響整個 RAG 流程的重要參數統一放在這裡，避免散落在各模組。
 """
 
+import os
 from pathlib import Path
 
 
@@ -19,6 +20,10 @@ PROCESSED_DATA_DIR: Path = DATA_DIR / "processed"
 LLM_MODEL_NAME: str = "gemma3:4b"
 EMBEDDING_MODEL_NAME: str = "bge-m3"
 
+# Ollama 服務位址；本機執行時留空（用預設 localhost），
+# 容器部署時由環境變數覆寫（例如 http://ollama:11434）。
+OLLAMA_BASE_URL: str | None = os.environ.get("OLLAMA_BASE_URL") or None
+
 # Chunking 設定（中英混雜文件建議）
 CHUNK_SIZE: int = 600
 CHUNK_OVERLAP: int = 120
@@ -29,9 +34,18 @@ COLLECTION_NAME: str = "kb_rag_docs"
 # 檢索設定
 RETRIEVAL_TOP_K: int = 5
 
+# 檢索模式："vector"（純向量）或 "hybrid"（向量 + BM25 關鍵字，RRF 融合）。
+# BM25 對條號、金額、專有名詞等字面匹配較強，與語意向量互補。
+# 消融實驗（eval/RESULTS.md）：hybrid 排序品質與純向量相當，
+# 且能救回相關度門檻誤殺的問題（誤拒率 15% -> 12.5%），故設為預設。
+RETRIEVAL_MODE: str = "hybrid"
+
 # 重排序（rerank）設定
 # 先檢索較多候選，再用 LLM（gemma3:4b）依相關度重排，最後取 RETRIEVAL_TOP_K 段。
-RERANK_ENABLED: bool = True
+# 消融實驗（eval/RESULTS.md）：bge-m3 在本語料的排序已近乎飽和（hit@1 97.5%），
+# 4B 模型的 listwise 重排反而把 hit@1 拉低到 67.5~75%、MRR 0.96 -> 0.78~0.84，
+# 且平均多 3 秒延遲，故預設關閉；保留開關供更大模型或更難語料時評估。
+RERANK_ENABLED: bool = False
 RERANK_CANDIDATE_K: int = 10
 
 # 檢索相關度門檻：最佳相似度低於此值時，直接回覆找不到，不進重排與生成。

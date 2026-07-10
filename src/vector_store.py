@@ -10,7 +10,12 @@ import chromadb
 from langchain_ollama import OllamaEmbeddings
 from tqdm import tqdm
 
-from kb_rag.config import COLLECTION_NAME, EMBEDDING_MODEL_NAME, VECTOR_DB_DIR
+from kb_rag.config import (
+    COLLECTION_NAME,
+    EMBEDDING_MODEL_NAME,
+    OLLAMA_BASE_URL,
+    VECTOR_DB_DIR,
+)
 
 
 class QueryResult(TypedDict):
@@ -37,7 +42,7 @@ class ChromaVectorStore:
 
         self.client = chromadb.PersistentClient(path=self.persist_directory.as_posix())
         self.collection = self.client.get_or_create_collection(name=collection_name)
-        self.embedder = OllamaEmbeddings(model=embedding_model_name)
+        self.embedder = OllamaEmbeddings(model=embedding_model_name, base_url=OLLAMA_BASE_URL)
 
     def reset_collection(self) -> None:
         """刪除並重建 collection，避免重複資料。"""
@@ -105,6 +110,29 @@ class ChromaVectorStore:
             written += len(batch)
 
         return written
+
+    def get_all_entries(self, batch_size: int = 500) -> list[dict[str, Any]]:
+        """分批撈出 collection 內所有 chunk（供建 BM25 索引等用途）。"""
+        entries: list[dict[str, Any]] = []
+        total = self.count()
+        for offset in range(0, total, batch_size):
+            batch = self.collection.get(
+                offset=offset,
+                limit=batch_size,
+                include=["documents", "metadatas"],
+            )
+            ids = batch.get("ids") or []
+            docs = batch.get("documents") or []
+            metas = batch.get("metadatas") or []
+            for i, doc_id in enumerate(ids):
+                entries.append(
+                    {
+                        "id": str(doc_id),
+                        "text": str(docs[i]) if i < len(docs) else "",
+                        "metadata": dict(metas[i]) if i < len(metas) and metas[i] else {},
+                    }
+                )
+        return entries
 
     def query(self, query_text: str, top_k: int = 5) -> list[QueryResult]:
         """語意查詢向量資料庫。"""
