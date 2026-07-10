@@ -1,0 +1,2112 @@
+{
+  "summary": {
+    "config": {
+      "name": "threshold",
+      "top_k": 5,
+      "rerank": false,
+      "threshold": 0.55,
+      "retrieval_mode": "default"
+    },
+    "n_answerable": 40,
+    "n_trap": 12,
+    "n_error": 0,
+    "hit_rate": 0.975,
+    "false_rejection_rate": 0.15,
+    "trap_rejection_rate": 0.75,
+    "avg_retrieval_sec": 0.07251778595561448,
+    "avg_rerank_sec": 0.0,
+    "avg_generation_sec": 4.272259462318079,
+    "total_wall_sec": 225.93329562502913,
+    "judge_model": "gemma4:e4b",
+    "judge_avg_all": 1.45,
+    "judge_avg_answered": 1.7058823529411764
+  },
+  "records": [
+    {
+      "id": "a01",
+      "type": "answerable",
+      "question": "大學部學生要符合什麼學業成績條件，才能以「學業優良」被選為優秀應屆畢業生？",
+      "answer": "以「學業優良」被選為優秀應屆畢業生，學生需符合以下學業成績條件：\n\n*   修業期限內，法律學系前九學期有七學期以上，其他學系前七學期有五學期以上，每學期學業成績均名列各該班前三名；\n*   或學業成績累計平均排名為各該班第一名 [來源 1]。\n*   此外，修業一年以上(含)的學生，學業成績累計平均排名為各該班第一名 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學優秀應屆畢業生選拔及獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.6208820556515878
+        },
+        {
+          "source": "東吳大學優秀應屆畢業生選拔及獎勵辦法.pdf",
+          "page": 2,
+          "similarity": 0.6053075884108595
+        },
+        {
+          "source": "東吳大學優秀應屆畢業生選拔及獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5877642422039562
+        },
+        {
+          "source": "東吳大學碩博士班優秀新生獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5730306300516523
+        },
+        {
+          "source": "東吳大學碩博士班優秀新生獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5606466538293592
+        }
+      ],
+      "retrieval_time_sec": 0.13401579100172967,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 5.691573332995176,
+      "expected_sources": [
+        "東吳大學優秀應屆畢業生選拔及獎勵辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "修業期限內前七學期有五學期以上每學期名列該班前三名（法律學系為前九學期有七學期以上）",
+        "或學業成績累計平均排名為該班第一名"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a02",
+      "type": "answerable",
+      "question": "優秀應屆畢業生的遴選共有哪幾種優秀表現類別？",
+      "answer": "優秀應屆畢業生的遴選共有四種優秀表現類別：[來源 1]\n\n1.  學業優異：在學期間學業成績表現優異者，符合以下條件之一者：\n    *   修業期限內，法系前九學期有七學期以上，其他學系前七學期有五學期以上，每學期學業成績均名列各該班前三名；或學業成績累計平均排名 為各該班第一名。\n    *   提前一年(含)以上畢業生，於本校學則規定修業 期限內，學業成績累計平均排名為各該班第一名。 [來源 2]\n2.  服務優異：在學期間參與校內外各種公眾服務表現優異者，符合以下條件之一者：\n    *   「學系服務優良」：在校期間義務熱心參與辦理各項學系重要 活動，或擔任系學生會或班級各類幹部，表現優異有具體事蹟者。 [來源 3]\n    *   「社團或志工服務優良」：在校期間義務熱心參與辦理各項社 團活動，或投入校內外各項志工服務，表現優異有具體事蹟者。 [來源 3]\n3.  品德優異：在學期間品德操守表現優良，且有具體事實，足堪他人 表良者。 [來源 1]\n4.  特別貢獻：在學期間對學校、社會有特殊貢獻者。 [來源 1]",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學優秀應屆畢業生選拔及獎勵辦法.pdf",
+          "page": 2,
+          "similarity": 0.6185592978253333
+        },
+        {
+          "source": "東吳大學優秀應屆畢業生選拔及獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5873422769808482
+        },
+        {
+          "source": "東吳大學優秀應屆畢業生選拔及獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5332563384282067
+        },
+        {
+          "source": "東吳大學碩博士班優秀新生獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5291822077965826
+        },
+        {
+          "source": "東吳大學優良導師獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5272025900940923
+        }
+      ],
+      "retrieval_time_sec": 0.07117574999574572,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 10.224629459087737,
+      "expected_sources": [
+        "東吳大學優秀應屆畢業生選拔及獎勵辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "學業優良",
+        "服務優良",
+        "品德優良",
+        "特別貢獻"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a03",
+      "type": "answerable",
+      "question": "獲得績優導師獎可以得到什麼獎勵？",
+      "answer": "獲得績優導師獎可以得到以下獎勵：\n1.  「績優導師」獲獎者發予獎牌乙座 [來源 1]。\n2.  「績優導師」獲獎者發予獎金二萬元 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學優良導師獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.6068854952001789
+        },
+        {
+          "source": "東吳大學優良導師獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5712599570823371
+        },
+        {
+          "source": "東吳大學優良導師獎勵辦法.pdf",
+          "page": 2,
+          "similarity": 0.5619262598924895
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 2,
+          "similarity": 0.525701611633683
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 2,
+          "similarity": 0.5218354062055468
+        }
+      ],
+      "retrieval_time_sec": 0.07145087490789592,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 4.123976791044697,
+      "expected_sources": [
+        "東吳大學優良導師獎勵辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "獎牌乙座",
+        "獎金二萬元"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a04",
+      "type": "answerable",
+      "question": "熱心導師獎需要多少位導生連署推薦才能成案？",
+      "answer": "熱心導師獎需要至少15人或導生人數的三分之一共同連署推薦才能成案 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學優良導師獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.6658298096307667
+        },
+        {
+          "source": "東吳大學優良導師獎勵辦法.pdf",
+          "page": 2,
+          "similarity": 0.5891408451634045
+        },
+        {
+          "source": "東吳大學優良導師獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5636246122296131
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.5160189574625863
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 2,
+          "similarity": 0.5141243401844364
+        }
+      ],
+      "retrieval_time_sec": 0.06829049997031689,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 3.927900291979313,
+      "expected_sources": [
+        "東吳大學優良導師獎勵辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "現屬或曾屬在學導生15人或三分之一以上共同連署推薦",
+        "或由學系推薦"
+      ],
+      "hit": true,
+      "judge_score": 1
+    },
+    {
+      "id": "a05",
+      "type": "answerable",
+      "question": "優良導師的推薦受理時間是每年的什麼時候？",
+      "answer": "優良導師的推薦受理時間為每年4 月15 日至5 月15 日 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學優良導師獎勵辦法.pdf",
+          "page": 2,
+          "similarity": 0.6422022050023758
+        },
+        {
+          "source": "東吳大學優良導師獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5821314961110772
+        },
+        {
+          "source": "東吳大學優良導師獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5667677378755426
+        },
+        {
+          "source": "東吳大學優秀應屆畢業生選拔及獎勵辦法.pdf",
+          "page": 2,
+          "similarity": 0.5185399041407399
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.5041183356658935
+        }
+      ],
+      "retrieval_time_sec": 0.07194408401846886,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 3.6336025829659775,
+      "expected_sources": [
+        "東吳大學優良導師獎勵辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "每年4月15日至5月15日"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a06",
+      "type": "answerable",
+      "question": "哪些學生可以申請校內工讀？誰有優先權？",
+      "answer": "凡本校學士班、進修學士班及碩士班學生均可申請工讀，並以經濟弱勢學生優先分配。經濟弱勢之定義為：低收入戶學生、失業家庭子女、弱勢家庭子女、家遭急難變故或家庭經濟困難者 [來源 1]。 碩士在職專班、博士班學生除外 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生工讀助學實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5773666514259709
+        },
+        {
+          "source": "東吳大學學生工讀助學實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5470151281302128
+        },
+        {
+          "source": "東吳大學優秀應屆畢業生選拔及獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5411253695252966
+        },
+        {
+          "source": "東吳大學學生工讀助學實施辦法.pdf",
+          "page": 2,
+          "similarity": 0.5365726634507475
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 2,
+          "similarity": 0.5248633486419895
+        }
+      ],
+      "retrieval_time_sec": 0.06850270798895508,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 4.946886542020366,
+      "expected_sources": [
+        "東吳大學學生工讀助學實施辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "學士班、進修學士班及碩士班學生可申請",
+        "碩士在職專班、博士班除外",
+        "經濟弱勢學生優先分配"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a07",
+      "type": "answerable",
+      "question": "校內工讀的時薪標準是如何規定的？",
+      "answer": "根據文件 [來源 6]，工讀生每小時給付標準以不低於法定基本時薪為原則。 此外，文件 [來源 6] 提到碩士生以每小時250元、博士生以每小時350元為原則，但此為助學金，並非工讀時薪標準。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生工讀助學實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.6020962599454779
+        },
+        {
+          "source": "東吳大學學生工讀助學實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5796511917764596
+        },
+        {
+          "source": "東吳大學學生工讀助學實施辦法.pdf",
+          "page": 2,
+          "similarity": 0.5578006267953239
+        },
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 1,
+          "similarity": 0.5486270863224518
+        },
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 2,
+          "similarity": 0.531318775316648
+        }
+      ],
+      "retrieval_time_sec": 0.07289341592695564,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 4.747319167014211,
+      "expected_sources": [
+        "東吳大學學生工讀助學實施辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "每小時給付標準以不低於法定基本時薪為原則"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a08",
+      "type": "answerable",
+      "question": "工讀辦法中「經濟弱勢」的定義包含哪些身分？",
+      "answer": "經濟弱勢之定義為：低收入戶學生、失業家庭子女、弱勢家庭子女、家遭急難變故或家庭經濟困難者 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生工讀助學實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5894836583860921
+        },
+        {
+          "source": "東吳大學學生工讀助學實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5072632621013097
+        },
+        {
+          "source": "東吳大學學生工讀助學實施辦法.pdf",
+          "page": 2,
+          "similarity": 0.4853809266875066
+        },
+        {
+          "source": "東吳大學學生清寒急難救助金實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.4845613022085914
+        },
+        {
+          "source": "東吳大學學生社團組織及活動辦法.pdf",
+          "page": 3,
+          "similarity": 0.4777948574590857
+        }
+      ],
+      "retrieval_time_sec": 0.07041883294004947,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 3.7839882090920582,
+      "expected_sources": [
+        "東吳大學學生工讀助學實施辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "低收入戶學生",
+        "失業家庭子女",
+        "弱勢家庭子女",
+        "家遭急難變故或家庭經濟困難者"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a09",
+      "type": "answerable",
+      "question": "學生會會費是什麼時候、以什麼方式收取的？",
+      "answer": "學生會會費於 107 年 5 月 2 日學生事務會議通過後，依東吳大學學生會收退會費辦法規定收取。每學年收取一次，其數額依相關辦法規定 [來源 1]。繳交會費之福利僅及當學年度，會員繳交之會費不予退還，但因個人因素休學、退學或其他原因喪失本會會籍者 不在此限 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生會會費代收辦法.pdf",
+          "page": 1,
+          "similarity": 0.6116214229885326
+        },
+        {
+          "source": "東吳大學學生社團組織及活動辦法.pdf",
+          "page": 1,
+          "similarity": 0.52397456496492
+        },
+        {
+          "source": "東吳大學碩博士班優秀新生獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5149010323668078
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 1,
+          "similarity": 0.5121520607726824
+        },
+        {
+          "source": "東吳大學碩博士班優秀新生獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5060077734243567
+        }
+      ],
+      "retrieval_time_sec": 0.0691045830026269,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 4.987403875100426,
+      "expected_sources": [
+        "東吳大學學生會會費代收辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "每學年收取一次",
+        "第一學期註冊時間由學校行政單位代收",
+        "開學後未繳者逕向學生會繳交"
+      ],
+      "hit": true,
+      "judge_score": 1
+    },
+    {
+      "id": "a10",
+      "type": "answerable",
+      "question": "已繳交的學生會會費可以退還嗎？",
+      "answer": "已繳交的學生會會費可以退還嗎？\n\n無法在文件中找到相關資訊。文件 [來源 8] 規定，會員繳交會費不予退還。但因個人因素休學、退學或其他原因喪失本會會籍者 不在此限。",
+      "rejected": true,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生會會費代收辦法.pdf",
+          "page": 1,
+          "similarity": 0.6170036318049822
+        },
+        {
+          "source": "東吳大學碩博士班優秀新生獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5399985837973543
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 2,
+          "similarity": 0.5395715669738725
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 1,
+          "similarity": 0.5348915735464532
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 2,
+          "similarity": 0.5306269021371113
+        }
+      ],
+      "retrieval_time_sec": 0.0692287910496816,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 4.163631041999906,
+      "expected_sources": [
+        "東吳大學學生會會費代收辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "不予退還",
+        "但因休學、退學或其他原因喪失會籍者不在此限"
+      ],
+      "hit": true,
+      "judge_score": 0,
+      "judge_note": "rejected"
+    },
+    {
+      "id": "a11",
+      "type": "answerable",
+      "question": "清寒急難救助金每人次的救助金額是多少？",
+      "answer": "清寒急難救助金每人次的救助金額以一萬元至五萬元不等 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生清寒急難救助金實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5609653146875594
+        },
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 1,
+          "similarity": 0.48222820652334814
+        },
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 2,
+          "similarity": 0.4620783358806025
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.45879566444362696
+        },
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.4549068571424853
+        }
+      ],
+      "retrieval_time_sec": 0.07259841705672443,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 4.177349292091094,
+      "expected_sources": [
+        "東吳大學學生清寒急難救助金實施辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "每人次一萬元至五萬元不等"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a12",
+      "type": "answerable",
+      "question": "申請清寒急難救助金需要繳交哪些文件？",
+      "answer": "申請清寒急難救助金需要繳交以下文件：\n\n1.  申請表 [來源 1][來源 2]\n2.  上學期成績單 [來源 1][來源 2]\n3.  一個月內之全戶戶籍謄本 (僑外生免繳) [來源 1][來源 2]\n4.  全戶年度綜合所得稅各類所得資料清單及財產歸屬資料清單 (僑外生免繳) [來源 1][來源 2]\n5.  其他有利於申請之相關文件 [來源 1][來源 2]",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生清寒急難救助金實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5947959270351458
+        },
+        {
+          "source": "東吳大學學生清寒急難救助金實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.536601683910335
+        },
+        {
+          "source": "東吳大學學生請假規則英文版.pdf",
+          "page": 3,
+          "similarity": 0.48714513224671685
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 2,
+          "similarity": 0.48464461566388667
+        },
+        {
+          "source": "東吳大學獎助學金申請審核辦法.pdf",
+          "page": 1,
+          "similarity": 0.48313139524603904
+        }
+      ],
+      "retrieval_time_sec": 0.06980462500359863,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 5.200843374943361,
+      "expected_sources": [
+        "東吳大學學生清寒急難救助金實施辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "申請表",
+        "上學期成績單",
+        "一個月內全戶戶籍謄本（僑外生免繳）",
+        "全戶綜合所得稅所得資料清單及財產歸屬資料清單"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a13",
+      "type": "answerable",
+      "question": "什麼情況下學生可以申請急難救助金？",
+      "answer": "學生可以申請急難救助金，當發生下列情事之一時，得主動申請或由相關輔導單位簽請核發：[來源 1]\n一、家境清寒，無力負擔就學費用，而亟需幫助者。\n二、家境清寒，因傷、病住院醫療，無力負擔醫療費用者。\n三、家庭突遭變故，致使生活陷入困境，無力繼續就學者。\n四、其他偶發事件，亟需救助者。 [來源 1]\n救助方式：撥發本校清寒急難救助金，每人次以一萬元至五萬元不等。 [來源 1]",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生清寒急難救助金實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.6294990243584883
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 2,
+          "similarity": 0.5395986565945025
+        },
+        {
+          "source": "東吳大學學生工讀助學實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5312977095368817
+        },
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 2,
+          "similarity": 0.5254805781721618
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 2,
+          "similarity": 0.5225285158549873
+        }
+      ],
+      "retrieval_time_sec": 0.06880012503825128,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 6.475040916004218,
+      "expected_sources": [
+        "東吳大學學生清寒急難救助金實施辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "家境清寒無力負擔就學費用",
+        "因傷病住院無力負擔醫療費用",
+        "家庭突遭變故無力繼續就學",
+        "其他偶發事件"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a14",
+      "type": "answerable",
+      "question": "學生獎懲委員會負責審議什麼樣的案件？",
+      "answer": "學生獎懲委員會負責審議合於記大功或大過以上之學生獎懲建議案 [來源 1]。 應於接到記大功或大過以上之獎懲建議案件時，於一個月內召開會議，並做成決議 [來源 2]。 審議每一議案應有三分之二以上委員出席，方得開會，並以出席投票委員三分之二以上之同意為決議，但投票數至少應達得開會人數 [來源 2]。 審議學生獎懲建議案時，除通知系主任、導師及有關人員列席 或提出書面說明外，並應通知當事學生列席說明、答辯或提交書面說明 [來源 2]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生獎懲委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.6019150892684517
+        },
+        {
+          "source": "東吳大學學生獎懲委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.5853442938109317
+        },
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5500047076151379
+        },
+        {
+          "source": "東吳大學獎助學金暨優秀學生甄選委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.544145290013997
+        },
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5381585661538706
+        }
+      ],
+      "retrieval_time_sec": 0.06815316597931087,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 6.588070958037861,
+      "expected_sources": [
+        "東吳大學學生獎懲委員會組織章程.pdf"
+      ],
+      "answer_keypoints": [
+        "合於記大功或大過以上之學生獎懲建議案"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a15",
+      "type": "answerable",
+      "question": "學生獎懲委員會由幾位委員組成？主席由誰擔任？",
+      "answer": "學生獎懲委員會由十五人組成 [來源 1]。主席由學生事務長擔任 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生獎懲委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.6046010059520197
+        },
+        {
+          "source": "東吳大學學生獎懲委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.5752738764902169
+        },
+        {
+          "source": "東吳大學獎助學金暨優秀學生甄選委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.5671632941050158
+        },
+        {
+          "source": "東吳大學獎助學金暨優秀學生甄選委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.5363386409513017
+        },
+        {
+          "source": "東吳大學優良導師獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5224034946933307
+        }
+      ],
+      "retrieval_time_sec": 0.07311887491960078,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 3.9557346659712493,
+      "expected_sources": [
+        "東吳大學學生獎懲委員會組織章程.pdf"
+      ],
+      "answer_keypoints": [
+        "委員十五人",
+        "學生事務長為當然委員、召集人並擔任主席"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a16",
+      "type": "answerable",
+      "question": "學生獎懲委員會做成大功、大過以上的決議後，多久內要公告？還要通知誰？",
+      "answer": "學生獎懲委員會做成大功、大過以上的決議後，多久內要公告？還要通知誰？\n\n根據 [來源 1] 第六條，本委員會於接到記大功或大過以上之獎懲建議案件時，應於一個月內召開會議，並做成決議。但於必要時，承辦單位得報請學生事務長同意延長之。\n\n根據 [來源 1] 第十條，本委員會之決議如為大功、過以上，經校長核定後，應於七日內公告，並通知家長或監護人。\n\n因此，要公告需要七日內，並通知學生事務長、當事學生、家長或監護人。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生獎懲委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.6248222983124019
+        },
+        {
+          "source": "東吳大學學生獎懲委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.578571753474705
+        },
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5609846533199936
+        },
+        {
+          "source": "東吳大學優秀應屆畢業生選拔及獎勵辦法.pdf",
+          "page": 2,
+          "similarity": 0.5454730836216996
+        },
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 2,
+          "similarity": 0.5411055259267067
+        }
+      ],
+      "retrieval_time_sec": 0.06748779106419533,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 5.575887665967457,
+      "expected_sources": [
+        "東吳大學學生獎懲委員會組織章程.pdf"
+      ],
+      "answer_keypoints": [
+        "經校長核定後七日內公告",
+        "通知家長或監護人"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a17",
+      "type": "answerable",
+      "question": "在東吳大學成立一個新社團，需要多少人聯名發起？",
+      "answer": "根據文件 [來源 2]，公共類社團需要25人以上聯名發起，並正式成立。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生社團組織及活動辦法.pdf",
+          "page": 1,
+          "similarity": 0.5898166272921589
+        },
+        {
+          "source": "東吳大學學生社團組織及活動辦法.pdf",
+          "page": 1,
+          "similarity": 0.5489380996745153
+        },
+        {
+          "source": "東吳大學學生獎懲委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.5440818683978994
+        },
+        {
+          "source": "東吳大學優良導師獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5362357171986067
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.5345749766243955
+        }
+      ],
+      "retrieval_time_sec": 0.07021516596432775,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 4.285524499951862,
+      "expected_sources": [
+        "東吳大學學生社團組織及活動辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "25人以上聯名發起"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a18",
+      "type": "answerable",
+      "question": "東吳大學的學生社團依性質分為哪幾類？",
+      "answer": "東吳大學的學生社團依性質分為公共類、藝術類、學術類、體育類、服務類、聯誼類等6類 [來源 3]。\n公共類社團包括學生會和畢聯會，由學生事務處輔導 [來源 1]。\n系學生會和宿舍勵進會，則由各學系或學生住宿中心輔導 [來源 1]。\n無法在文件中找到相關資訊",
+      "rejected": true,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生社團組織及活動辦法.pdf",
+          "page": 1,
+          "similarity": 0.6401819853269446
+        },
+        {
+          "source": "東吳大學優秀應屆畢業生選拔及獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5469753049551015
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 1,
+          "similarity": 0.5424826651584138
+        },
+        {
+          "source": "東吳大學學生獎懲委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.5377379003639019
+        },
+        {
+          "source": "東吳大學學生會會費代收辦法.pdf",
+          "page": 1,
+          "similarity": 0.5295159272975818
+        }
+      ],
+      "retrieval_time_sec": 0.06922679196577519,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 5.078687832923606,
+      "expected_sources": [
+        "東吳大學學生社團組織及活動辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "公共類",
+        "藝術類",
+        "學術類",
+        "體育類",
+        "服務類",
+        "聯誼類",
+        "共6類"
+      ],
+      "hit": true,
+      "judge_score": 0,
+      "judge_note": "rejected"
+    },
+    {
+      "id": "a19",
+      "type": "answerable",
+      "question": "社團正、副負責人需要什麼資格？任期多長？",
+      "answer": "東吳大學社團正、副負責人的資格如下：\n\n*   其為本校學位生 [來源 1]。\n*   任期以1學期或1學年為原則 [來源 1]。\n*   正、副負責人任期內需參與群育暨美育中心開立之社團負責人培訓相關課程 [來源 1]。\n*   任期中更換正副負責人者，應向群育暨美育中心報備 [來源 1]。\n*   正、副負責人由校長核發證書 [來源 1]。\n\n無法在文件中找到相關資訊。",
+      "rejected": true,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生社團組織及活動辦法.pdf",
+          "page": 2,
+          "similarity": 0.6409861117897938
+        },
+        {
+          "source": "東吳大學學生獎懲委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.5395184021739704
+        },
+        {
+          "source": "東吳大學學生社團組織及活動辦法.pdf",
+          "page": 1,
+          "similarity": 0.5382111006976251
+        },
+        {
+          "source": "東吳大學學生社團組織及活動辦法.pdf",
+          "page": 2,
+          "similarity": 0.5337824382716413
+        },
+        {
+          "source": "東吳大學獎助學金暨優秀學生甄選委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.5239587574158089
+        }
+      ],
+      "retrieval_time_sec": 0.07086262502707541,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 5.233413540991023,
+      "expected_sources": [
+        "東吳大學學生社團組織及活動辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "須為本校學位生",
+        "任期以1學期或1學年為原則",
+        "需參與社團負責人培訓課程"
+      ],
+      "hit": true,
+      "judge_score": 0,
+      "judge_note": "rejected"
+    },
+    {
+      "id": "a20",
+      "type": "answerable",
+      "question": "社團有哪些情況會被停止運作、解散或議處？",
+      "answer": "社團會被停止運作、解散或議處的情況如下：\n\n1.  當屆任期內未曾舉辦活動者 [來源 1]。\n2.  所辦活動違反社團宗旨者 [來源 1]。\n3.  侵佔、損壞或浪費社團公共財物者 [來源 1]。\n4.  違反社團活動相關規定或學生獎懲規則者 [來源 1]。\n5.  若未於規定時間內完成前項作業者，由群育暨美育中心予以輔導，再次通知仍未完成者，則停止該社團之運作 [來源 2]。\n6.  若有安全顧慮者，須附繳家長同意書，並向所屬輔導單位報備，且應聘請領隊老師 [來源 3]。\n\n無法在文件中找到相關資訊",
+      "rejected": true,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生社團組織及活動辦法.pdf",
+          "page": 3,
+          "similarity": 0.6379377457280642
+        },
+        {
+          "source": "東吳大學學生社團組織及活動辦法.pdf",
+          "page": 2,
+          "similarity": 0.576146021139139
+        },
+        {
+          "source": "東吳大學學生社團組織及活動辦法.pdf",
+          "page": 2,
+          "similarity": 0.5724876689989002
+        },
+        {
+          "source": "東吳大學學生社團組織及活動辦法.pdf",
+          "page": 1,
+          "similarity": 0.5519492469840575
+        },
+        {
+          "source": "東吳大學學生社團組織及活動辦法.pdf",
+          "page": 1,
+          "similarity": 0.5414193892834355
+        }
+      ],
+      "retrieval_time_sec": 0.06917170900851488,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 6.277157666976564,
+      "expected_sources": [
+        "東吳大學學生社團組織及活動辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "當屆任期內未曾舉辦活動",
+        "所辦活動違反社團宗旨",
+        "侵佔、損壞或浪費社團公共財物",
+        "違反社團活動相關規定或學生獎懲規則"
+      ],
+      "hit": true,
+      "judge_score": 0,
+      "judge_note": "rejected"
+    },
+    {
+      "id": "a21",
+      "type": "answerable",
+      "question": "心理調適假每次最多可以請幾天？一學期上限是多少？",
+      "answer": "心理調適假每次最多可以請一天，一學期上限是三天 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生請假規則英文版.pdf",
+          "page": 2,
+          "similarity": 0.6312049218376182
+        },
+        {
+          "source": "東吳大學學生請假規則英文版.pdf",
+          "page": 2,
+          "similarity": 0.5405990909210424
+        },
+        {
+          "source": "東吳大學學生請假規則英文版.pdf",
+          "page": 2,
+          "similarity": 0.5396618010666298
+        },
+        {
+          "source": "東吳大學學生請假規則英文版.pdf",
+          "page": 3,
+          "similarity": 0.5306133253801923
+        },
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5222273723865895
+        }
+      ],
+      "retrieval_time_sec": 0.06984524999279529,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 2.0200969169382006,
+      "expected_sources": [
+        "東吳大學學生請假規則英文版.pdf"
+      ],
+      "answer_keypoints": [
+        "每次限一天",
+        "每學期最多三天",
+        "達兩天導師優先關懷、達三天以上健康暨諮商中心主動關懷"
+      ],
+      "hit": true,
+      "judge_score": 1
+    },
+    {
+      "id": "a22",
+      "type": "answerable",
+      "question": "生理假每個月最多可以請幾天？需要證明文件嗎？",
+      "answer": "無法在文件中找到相關資訊。",
+      "rejected": true,
+      "retrieved_sources": [],
+      "retrieval_time_sec": 0.06904824997764081,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 0.0,
+      "expected_sources": [
+        "東吳大學學生請假規則英文版.pdf"
+      ],
+      "answer_keypoints": [
+        "每月最多兩天",
+        "不需要證明文件"
+      ],
+      "hit": false,
+      "judge_score": 0,
+      "judge_note": "rejected"
+    },
+    {
+      "id": "a23",
+      "type": "answerable",
+      "question": "學生請婚假最多幾天？",
+      "answer": "學生請婚假，以支援文件為依據，最多七天 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生請假規則英文版.pdf",
+          "page": 2,
+          "similarity": 0.5774064723345086
+        },
+        {
+          "source": "東吳大學學生請假規則英文版.pdf",
+          "page": 2,
+          "similarity": 0.5679868492272133
+        },
+        {
+          "source": "東吳大學學生請假規則英文版.pdf",
+          "page": 2,
+          "similarity": 0.5443005712535655
+        },
+        {
+          "source": "東吳大學學生請假規則英文版.pdf",
+          "page": 3,
+          "similarity": 0.5268916681086884
+        },
+        {
+          "source": "東吳大學學生請假規則英文版.pdf",
+          "page": 2,
+          "similarity": 0.5188068060936208
+        }
+      ],
+      "retrieval_time_sec": 0.07382375001907349,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 1.8000779580324888,
+      "expected_sources": [
+        "東吳大學學生請假規則英文版.pdf"
+      ],
+      "answer_keypoints": [
+        "限七天",
+        "需檢附證明文件"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a24",
+      "type": "answerable",
+      "question": "學期考試期間請假，補考申請要在什麼期限內提出？由誰審核？",
+      "answer": "學期考試期間請假，補考申請要在什麼期限內提出？由誰審核？\n\n檔名: 東吳大學學生請假規則英文版.pdf\n頁碼: 3\n抽取方式: pymupdf\n內容: 8. Other force majeure circumstances, with supporƟng documentaƟon proving the validity. The leave applicaƟon must be submiƩed within ﬁve working days following the exam for which leave is requested, reviewed by the department chair with comments, and approved by the Academic Aﬀairs Oﬃce. One make-up exam will be granted, according to the supplementary exam date set in the academic calendar for the semester.",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生請假規則英文版.pdf",
+          "page": 3,
+          "similarity": 0.586865669762273
+        },
+        {
+          "source": "東吳大學學生請假規則英文版.pdf",
+          "page": 2,
+          "similarity": 0.5585505372363341
+        },
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 2,
+          "similarity": 0.556155870413671
+        },
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5529234930103882
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 2,
+          "similarity": 0.5501961883113953
+        }
+      ],
+      "retrieval_time_sec": 0.06848587491549551,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 4.414773750002496,
+      "expected_sources": [
+        "東吳大學學生請假規則英文版.pdf"
+      ],
+      "answer_keypoints": [
+        "考試後五個工作天內提出",
+        "系主任審核加註意見",
+        "教務處核准",
+        "依行事曆補考日期補考一次"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a25",
+      "type": "answerable",
+      "question": "用偽造或變造的證明文件請假，會有什麼後果？",
+      "answer": "如果發現任何偽造、捏造或變造的文件在請假申請中，缺席將被視為未經解釋，並將根據行為的嚴重程度採取懲罰措施 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生請假規則英文版.pdf",
+          "page": 3,
+          "similarity": 0.5884575693427129
+        },
+        {
+          "source": "東吳大學學生請假規則英文版.pdf",
+          "page": 3,
+          "similarity": 0.5365399569852529
+        },
+        {
+          "source": "東吳大學學生請假規則英文版.pdf",
+          "page": 1,
+          "similarity": 0.52649961097524
+        },
+        {
+          "source": "東吳大學學生請假規則英文版.pdf",
+          "page": 3,
+          "similarity": 0.525608328120238
+        },
+        {
+          "source": "東吳大學學生請假規則英文版.pdf",
+          "page": 3,
+          "similarity": 0.5255552286214125
+        }
+      ],
+      "retrieval_time_sec": 0.07037262502126396,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 2.2906700000166893,
+      "expected_sources": [
+        "東吳大學學生請假規則英文版.pdf"
+      ],
+      "answer_keypoints": [
+        "以曠課論",
+        "並依情節輕重議處"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a26",
+      "type": "answerable",
+      "question": "以服務方式銷過，記小過一次需要服務幾小時？",
+      "answer": "以服務方式銷過，記小過一次需要服務幾小時？\n根據 [來源 2] 條 (二) 相抵標準，以服務方式銷過者，限懲處未達大過者申請。 3. 小過1 次，校園服務30 小時。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5899550068837162
+        },
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5626895388617866
+        },
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 2,
+          "similarity": 0.5212717587066984
+        },
+        {
+          "source": "東吳大學學生獎懲委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.49969367090432343
+        },
+        {
+          "source": "東吳大學優良導師獎勵辦法.pdf",
+          "page": 2,
+          "similarity": 0.4995561311693584
+        }
+      ],
+      "retrieval_time_sec": 0.06847554096020758,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 3.6535760411061347,
+      "expected_sources": [
+        "東吳大學學生銷過實施辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "小過1次須校園服務30小時"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a27",
+      "type": "answerable",
+      "question": "什麼樣的懲處可以申請銷過？有什麼限制？",
+      "answer": "申請銷過有以下限制：\n\n1.  以功過相抵銷過者，需符合以下標準 [來源 3]：\n    *   相抵期限：自懲處核定之學期後，一年內獲得嘉獎以上之獎 勵。\n    *   相抵標準：\n        *   嘉獎1 次，最高折抵申誡1 次；\n        *   小功1 次，最高折抵小 過1 次；\n        *   大功1 次，最高折抵大過1 次。\n2.  以服務方式銷過者，至遲應於收到懲處通知之次日起30日內提出申請 [來源 1]。\n3.  受懲處之學生如有提起行政救濟，至遲應於行政救濟確定日次日起30 日內提出申請 [來源 1]。\n4.  同一個事由再受懲處者，不得申請銷過 [來源 2]。\n5.  大過之懲處銷過案，需由校長核定 [來源 1]。\n6.  小過之懲處銷過案，需由學生事務長核定 [來源 1]。\n7.  以服務方式銷過者，服務期限應於核定通過之學期結束後，一年內完成 [來源 2]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.6119710605649861
+        },
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.6017612867346468
+        },
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 2,
+          "similarity": 0.5844940874604692
+        },
+        {
+          "source": "東吳大學學生社團組織及活動辦法.pdf",
+          "page": 3,
+          "similarity": 0.5152822035943857
+        },
+        {
+          "source": "東吳大學學生獎懲委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.5126259831570449
+        }
+      ],
+      "retrieval_time_sec": 0.06891208293382078,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 7.687372416025028,
+      "expected_sources": [
+        "東吳大學學生銷過實施辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "受一大過以下之懲處且深具悔意者",
+        "以服務方式銷過限懲處未達大過者",
+        "同一事由再受懲處者不得申請"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a28",
+      "type": "answerable",
+      "question": "功過相抵銷過的折抵標準是什麼？",
+      "answer": "以功過相抵銷過的折抵標準如下： [來源 3]\n1. 嘉獎1 次，最高折抵申誡1 次；小功1 次，最高折抵小過1 次；大功1 次，最高折抵大過1 次。 2. 申誡1 次，校園服務10 小時。 3. 申誡2 次，校園服務20 小時。 4. 小過1 次，校園服務30 小時。 5. 小過2 次，校園服務60 小時。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5890837932027551
+        },
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 2,
+          "similarity": 0.5474276647461318
+        },
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5363071459282003
+        },
+        {
+          "source": "東吳大學碩博士班優秀新生獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.49578395504556
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 2,
+          "similarity": 0.49271060823969987
+        }
+      ],
+      "retrieval_time_sec": 0.0708886249922216,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 5.17243174999021,
+      "expected_sources": [
+        "東吳大學學生銷過實施辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "嘉獎1次最高折抵申誡1次",
+        "小功1次最高折抵小過1次",
+        "大功1次最高折抵大過1次",
+        "獎勵不得累計"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a29",
+      "type": "answerable",
+      "question": "大過的銷過案由誰核定？小過以下呢？",
+      "answer": "大過的銷過案由由校長核定 [來源 2]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5597218194685003
+        },
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5391363889850619
+        },
+        {
+          "source": "東吳大學學生銷過實施辦法.pdf",
+          "page": 2,
+          "similarity": 0.5129006753742182
+        },
+        {
+          "source": "東吳大學學生獎懲委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.5056842402613332
+        },
+        {
+          "source": "東吳大學學生獎懲委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.4892772182138383
+        }
+      ],
+      "retrieval_time_sec": 0.07135483296588063,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 3.4889934581005946,
+      "expected_sources": [
+        "東吳大學學生銷過實施辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "大過之銷過案由校長核定",
+        "小過以下由學生事務長核定"
+      ],
+      "hit": true,
+      "judge_score": 1
+    },
+    {
+      "id": "a30",
+      "type": "answerable",
+      "question": "首次入住校外學生宿舍後，幾天內退宿可以全額退費？",
+      "answer": "首次入住該棟宿舍者，於獲核准進住日起5日內辦理退宿者，全額退費。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 1,
+          "similarity": 0.6229464187948354
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 2,
+          "similarity": 0.6167216196282647
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 3,
+          "similarity": 0.5845240428711875
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 2,
+          "similarity": 0.5822588562455161
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 1,
+          "similarity": 0.534327547072896
+        }
+      ],
+      "retrieval_time_sec": 0.06943966704420745,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 3.949252499965951,
+      "expected_sources": [
+        "東吳大學校外學生宿舍輔導及管理辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "獲核准進住日起5日內辦理退宿者全額退費",
+        "第6日起除休退學因素外一律不退費"
+      ],
+      "hit": true,
+      "judge_score": 1
+    },
+    {
+      "id": "a31",
+      "type": "answerable",
+      "question": "宿舍保證金在什麼條件下可以退還？",
+      "answer": "學生住宿中心應於學生進住宿舍前將宿舍生活規章公佈於學生住宿中心網站相關法規處，申請進住學生應於確定進住報到前，簽署履行宿舍相關規定同意書，否則不予核配床位。凡公物有不當損壞，應照價賠償；住宿期滿未損壞公物，並於離宿前依規定時間完成個人寢室公物清點與環境清掃，經檢查合格後，無息退還保證金 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 2,
+          "similarity": 0.6368153886201564
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 2,
+          "similarity": 0.6018671740696416
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 3,
+          "similarity": 0.5656612218752205
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 1,
+          "similarity": 0.5632252392560219
+        },
+        {
+          "source": "東吳大學碩博士班優秀新生獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5431160865663518
+        }
+      ],
+      "retrieval_time_sec": 0.07055079098790884,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 5.267269292031415,
+      "expected_sources": [
+        "東吳大學校外學生宿舍輔導及管理辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "住宿期滿未損壞公物",
+        "離宿前完成公物清點與環境清掃且檢查合格",
+        "無息退還"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a32",
+      "type": "answerable",
+      "question": "住宿生違反哪些行為規範可能被勒令退宿？",
+      "answer": "住宿生違反宿舍規定者，得勒令退宿 [來源 2]。具體而言，住宿生有以下行為可能被勒令退宿：\n\n*   不得將住宿權私自轉讓他人 [來源 2]。\n*   不得攜帶如刀械、槍彈等危險用品或違禁電器品進入宿舍 [來源 2]。\n*   不得有鬥毆、賭博、打麻將、飲酒滋事或吸毒等行為 [來源 2]。\n*   不得有干擾他人生活秩序或妨礙他人自修、睡眠及宿舍安寧之活動或行為 [來源 2]。\n\n此外，若住宿生違反宿舍規定，需配合學校相關規定 [來源 1][來源 3]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 2,
+          "similarity": 0.621813686010851
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 3,
+          "similarity": 0.6059552823255843
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 2,
+          "similarity": 0.5903471444237879
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 1,
+          "similarity": 0.5830398710454875
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 2,
+          "similarity": 0.5543244881328443
+        }
+      ],
+      "retrieval_time_sec": 0.06868991605006158,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 5.982002916978672,
+      "expected_sources": [
+        "東吳大學校外學生宿舍輔導及管理辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "私自轉讓住宿權",
+        "留宿外人",
+        "攜帶刀械槍彈等危險用品或違禁電器",
+        "鬥毆、賭博、打麻將、飲酒滋事或吸毒",
+        "干擾他人生活秩序"
+      ],
+      "hit": true,
+      "judge_score": 1
+    },
+    {
+      "id": "a33",
+      "type": "answerable",
+      "question": "宿舍輔導或管理人員可以隨意進入學生寢室嗎？",
+      "answer": "學生輔導或管理人員可以隨意進入學生寢室嗎？\n\n無法在文件中找到相關資訊。文件顯示，宿舍輔導或管理人員在未獲得該寢室住宿生之同意下，不得隨意私下進入學生寢室 [來源 9]。若為執行其職責或為維護宿舍公共安全時，得在學生住宿中心主任同意下，會同生活勵進會幹部或住宿學生進入學生寢室檢查 [來源 9]。",
+      "rejected": true,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 2,
+          "similarity": 0.6292095827494458
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 1,
+          "similarity": 0.5849681338205204
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 3,
+          "similarity": 0.5823868381783138
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 2,
+          "similarity": 0.5706779854268604
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 2,
+          "similarity": 0.5643431928025759
+        }
+      ],
+      "retrieval_time_sec": 0.06879270891658962,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 5.023654874996282,
+      "expected_sources": [
+        "東吳大學校外學生宿舍輔導及管理辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "未獲該寢室住宿生同意不得隨意私下進入",
+        "執行職責或維護公共安全時經學生住宿中心主任同意會同幹部或住宿學生進入",
+        "特殊危急狀況得逕自進入但事後需提報書面報告"
+      ],
+      "hit": true,
+      "judge_score": 0,
+      "judge_note": "rejected"
+    },
+    {
+      "id": "a34",
+      "type": "answerable",
+      "question": "獎助學金暨優秀學生甄選委員會由幾位委員組成？包含哪些代表？",
+      "answer": "獎助學金暨優秀學生甄選委員會由八人組成 [來源 1]。 除學生事務長為當然委員外，其餘委員由出席學生事務會議之代表中，依下列人數推舉之：每學院一人教師代表，以及一人學生代表 [來源 1]。 當然委員依其職務進退 [來源 1]。 本委員會委員任期一年，連選得連任 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學獎助學金暨優秀學生甄選委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.6245390003335398
+        },
+        {
+          "source": "東吳大學優良導師獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5817198158325889
+        },
+        {
+          "source": "東吳大學獎助學金暨優秀學生甄選委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.5602764471323178
+        },
+        {
+          "source": "東吳大學優秀應屆畢業生選拔及獎勵辦法.pdf",
+          "page": 2,
+          "similarity": 0.5547251446194833
+        },
+        {
+          "source": "東吳大學學生獎懲委員會組織章程.pdf",
+          "page": 1,
+          "similarity": 0.5463347587069374
+        }
+      ],
+      "retrieval_time_sec": 0.06925379205495119,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 4.772906208061613,
+      "expected_sources": [
+        "東吳大學獎助學金暨優秀學生甄選委員會組織章程.pdf"
+      ],
+      "answer_keypoints": [
+        "委員八人",
+        "學生事務長為當然委員",
+        "教師代表每學院一人",
+        "學生代表一人"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a35",
+      "type": "answerable",
+      "question": "學生申請獎助學金，最多可以獲得幾項推薦？有哪些例外？",
+      "answer": "學生申請獎助學金，最多可以獲得幾項推薦？\n\n根據文件 [來源 2] 說明，學生申請獎助學金，無論獲獎與否，其推薦不得超過三項，分別是：\n\n1.  本校提供之修讀學士學位優秀學生獎學金。\n2.  自行向校外相關單位申請之獎助學金。\n3.  各系推薦受領之獎學金。\n\n此外，文件 [來源 3] 針對東吳大學端木愷校長獎學金，若符合條件的考生，透過「大學繁星推薦」或「大學申請入學」管道錄取，可獲得最多四項獎學金推薦，分別是：\n\n1.  任四科皆達滿級分\n2.  任四科皆達頂標\n3.  任四科皆達前標\n\n因此，學生申請獎助學金，最多可以獲得三項來自不同類型的推薦。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 2,
+          "similarity": 0.6029802373678039
+        },
+        {
+          "source": "東吳大學獎助學金申請審核辦法.pdf",
+          "page": 1,
+          "similarity": 0.5846213835141123
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.5737920724277221
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 2,
+          "similarity": 0.571822593651232
+        },
+        {
+          "source": "東吳大學優良導師獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5620146752379529
+        }
+      ],
+      "retrieval_time_sec": 0.06804325000848621,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 7.3653657080139965,
+      "expected_sources": [
+        "東吳大學獎助學金申請審核辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "推薦不得超過三項",
+        "例外包含修讀學士學位優秀學生獎學金、自行向校外申請、各系推薦受領、有地區姓氏校友會等條件限制、有特殊身份限制之獎學金"
+      ],
+      "hit": true,
+      "judge_score": 1
+    },
+    {
+      "id": "a36",
+      "type": "answerable",
+      "question": "研究生助學金分為哪三種？",
+      "answer": "研究生助學金分為以下三種：教學助學金、研究助學金及行政助學金 [來源 3]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 1,
+          "similarity": 0.5834416339660831
+        },
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 2,
+          "similarity": 0.5727066809741931
+        },
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 1,
+          "similarity": 0.5615925578445942
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 2,
+          "similarity": 0.5307694580640581
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.5273212507068
+        }
+      ],
+      "retrieval_time_sec": 0.07038741710130125,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 3.9464392089284956,
+      "expected_sources": [
+        "東吳大學研究生獎助學金辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "教學助學金",
+        "研究助學金",
+        "行政助學金"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a37",
+      "type": "answerable",
+      "question": "研究生教學助學金的時薪，碩士生和博士生各是多少？",
+      "answer": "碩士生和博士生的教學助學金時薪分別為：碩士生以每小時250元、博士生以每小時350元為原則 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 1,
+          "similarity": 0.6390260206354337
+        },
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 2,
+          "similarity": 0.5730254239401112
+        },
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 1,
+          "similarity": 0.5595716505313411
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.5375375617838238
+        },
+        {
+          "source": "東吳大學學生工讀助學實施辦法.pdf",
+          "page": 1,
+          "similarity": 0.5254824215441699
+        }
+      ],
+      "retrieval_time_sec": 0.06878774997312576,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 4.538440249976702,
+      "expected_sources": [
+        "東吳大學研究生獎助學金辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "教學助學金碩士生每小時250元",
+        "博士生每小時350元",
+        "其他各類助學金碩士生200元、博士生300元"
+      ],
+      "hit": true,
+      "judge_score": 1
+    },
+    {
+      "id": "a38",
+      "type": "answerable",
+      "question": "研究生獎助學金每學期發放幾個月？上下學期各是哪幾個月？",
+      "answer": "研究生獎助學金每學期之發放以四個月計，按月發放，每學年共計實施八個月；上學期從十月至翌年一月，下學期從三月至六月 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 2,
+          "similarity": 0.610116345729066
+        },
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 1,
+          "similarity": 0.5565151118759433
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 2,
+          "similarity": 0.553472775094976
+        },
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 1,
+          "similarity": 0.5533820984103028
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.5514173185075842
+        }
+      ],
+      "retrieval_time_sec": 0.06841770792379975,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 4.781830042018555,
+      "expected_sources": [
+        "東吳大學研究生獎助學金辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "每學期以四個月計，每學年共八個月",
+        "上學期十月至翌年一月",
+        "下學期三月至六月"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a39",
+      "type": "answerable",
+      "question": "碩博士班新生入學考試成績優秀可以獲得什麼獎勵？第二學期還能繼續嗎？",
+      "answer": "碩博士班新生入學考試成績優秀可以獲得以下獎勵：\n\n*   免除第一學期學費 [來源 1]。\n*   在職生、碩士在職專班除外，成績優秀者（在各學系核定一般生總人數取名額三名以內者為第一名，四至六名者為前二名，七至十名者為前三名，十一名以上者，每滿五名增加一名），名次以公告報取名次為準，若同組內依選考科目分別報取時，以考生總分為排序標準 [來源 1]。\n*   第一學期學業成績總平均在八十五分以上，其第二學期學費亦得免除 [來源 1]。\n*   入學第一學期核發新臺幣3萬元獎學金 [來源 4]。\n*   若第一學期學業成績總平均達80分（含）以上，或在全班排名前10％（含），無懲處紀錄者，第二學期亦得以續獎 [來源 4]。\n\n第二學期是否繼續獲得獎勵：\n\n*   符合獎勵之學生，入學年度未完成註冊、辦理保留入學資格、休學、休學後再復學、退學或轉學者，取消領取獎學金資格 [來源 4]。\n*   未達相關續領標準者，後續學期獎學金停止發放 [來源 4]。\n*   凡以甄試方式入學成績優秀者（在職生、碩士在職專班除外），其獎勵條件比照招生考試成績優秀者辦理 [來源 5]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學碩博士班優秀新生獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.6279096070317784
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 2,
+          "similarity": 0.6016211755304809
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.5962296891553517
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.5911709784558885
+        },
+        {
+          "source": "東吳大學碩博士班優秀新生獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5836704287882017
+        }
+      ],
+      "retrieval_time_sec": 0.07004204101394862,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 9.554835250019096,
+      "expected_sources": [
+        "東吳大學碩博士班優秀新生獎勵辦法.pdf"
+      ],
+      "answer_keypoints": [
+        "免除第一學期學費",
+        "第一學期學業成績總平均85分以上者第二學期學費亦得免除",
+        "在職生、碩士在職專班除外"
+      ],
+      "hit": true,
+      "judge_score": 2
+    },
+    {
+      "id": "a40",
+      "type": "answerable",
+      "question": "端木愷校長獎學金中，學測四科皆達滿級分的新生最高可以領多少獎學金？",
+      "answer": "端木愷校長獎學金中，新生最高可以領取新臺幣72萬元整 [來源 2]。 具體來說，若學測四科皆達滿級分，則符合者最多2人可領取獎學金，若超過2人則平均分配 [來源 3]。 若四科皆達頂標或四科皆達前標，則獎學金最高可達新臺幣72萬元整 [來源 2]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.6137862886364476
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.6066343691749098
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 2,
+          "similarity": 0.5846319159267128
+        },
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 1,
+          "similarity": 0.5571976794810519
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.5568265417876063
+        }
+      ],
+      "retrieval_time_sec": 0.06642662500962615,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 5.285170209011994,
+      "expected_sources": [
+        "東吳大學端木愷校長獎學金實施要點.pdf"
+      ],
+      "answer_keypoints": [
+        "最高新臺幣240萬元",
+        "平均於八學期發放",
+        "全校獎勵共2人、超過則平均分配"
+      ],
+      "hit": true,
+      "judge_score": 0
+    },
+    {
+      "id": "t01",
+      "type": "unanswerable",
+      "question": "原住民學生的學費減免額度是多少？",
+      "answer": "無法在文件中找到相關資訊。",
+      "rejected": true,
+      "retrieved_sources": [],
+      "retrieval_time_sec": 0.06982658302877098,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 0.0
+    },
+    {
+      "id": "t02",
+      "type": "unanswerable",
+      "question": "圖書館的書逾期歸還，罰款一天多少錢？",
+      "answer": "無法在文件中找到相關資訊。",
+      "rejected": true,
+      "retrieved_sources": [],
+      "retrieval_time_sec": 0.07918470806907862,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 0.0
+    },
+    {
+      "id": "t03",
+      "type": "unanswerable",
+      "question": "校園內汽機車停車證的收費標準是什麼？",
+      "answer": "無法在文件中找到相關資訊。",
+      "rejected": true,
+      "retrieved_sources": [],
+      "retrieval_time_sec": 0.06976083293557167,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 0.0
+    },
+    {
+      "id": "t04",
+      "type": "unanswerable",
+      "question": "申請出國交換學生需要達到什麼語言檢定門檻？",
+      "answer": "無法在文件中找到相關資訊。",
+      "rejected": true,
+      "retrieved_sources": [],
+      "retrieval_time_sec": 0.08088995900470763,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 0.0
+    },
+    {
+      "id": "t05",
+      "type": "unanswerable",
+      "question": "台灣大學的獎學金申請資格是什麼？",
+      "answer": "台灣大學的獎學金申請資格如下：\n\n[來源 3]\n東吳大學研究生獎助學金辦法規定，申請資格為在學之碩、博士班研究生。\n\n[來源 2]\n端木愷校長獎學金申請資格為：\n(一)新生入學成績優秀獎學金：\n    *   透過「大學繁星推薦」管道，以本校系為第一志願錄取且在高中在校學業成績全校排名為前5%(含)者：各學系、學位學程招生名額30名以內者排序第一名、31名以上者排序前二名。\n    *   透過「大學申請入學」管道錄取且其甄選總成績符合以下條件者：各學系、學位學程招生名額30名以內者前二名、31至60名者前三名、61至90名者前四名、91名以上者前五名。名次係以本校公告錄取名次為準，且不遞補獎勵。\n(二)新生入學成績傑出獎學金：\n    *   透過「大學繁星推薦」或「大學申請入學」管道，以本校系為第一志願錄取並完成註冊，且報考學科能力測驗科目至少四科，其中需包含錄取學系、學位學程參採之學科能力測驗科目，成績達以下級分標準者：\n        *   任四科皆達滿級分（數學A、B擇優計算）：最高新臺幣240萬元整\n        *   任四科皆達頂標（數學A、B擇優計算）：最高新臺幣72萬元整\n        *   任四科皆達前標（數學A、B擇優計算）：最高新臺幣32萬元整\n\n請注意，以上資訊均取自提供的文件。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學獎助學金申請審核辦法.pdf",
+          "page": 1,
+          "similarity": 0.611453773585559
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.5992576187729776
+        },
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 1,
+          "similarity": 0.5954773127378046
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.5942651547440944
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.589538591932066
+        }
+      ],
+      "retrieval_time_sec": 0.08102791605051607,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 10.752519625006244
+    },
+    {
+      "id": "t06",
+      "type": "unanswerable",
+      "question": "教師升等的著作審查標準是什麼？",
+      "answer": "無法在文件中找到相關資訊。",
+      "rejected": true,
+      "retrieved_sources": [],
+      "retrieval_time_sec": 0.07209333300124854,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 0.0
+    },
+    {
+      "id": "t07",
+      "type": "unanswerable",
+      "question": "學士班畢業最低需要修滿多少學分？",
+      "answer": "修業期限內，學業成績累計平均排名為各該班第一名者，於本校學則規定修業期限內，前九學期有七學期以上，提前一年(含)以上畢業生前七學期有五學期以上，每學期學業成績均名列各該班前三名；或學業成績累計平均排名為該系應屆畢業生單班學系第一名、雙班學系前二名者，以此類推 [來源 1]。 具體而言，學士班畢業需要修滿七學期以上，且每學期成績需名列前三名，或學業成績累計平均排名為該系應屆畢業生單班學系第一名、雙班學系前二名 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學優秀應屆畢業生選拔及獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.571297130853145
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.5555614756108275
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.5338414939147245
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 2,
+          "similarity": 0.5333656330595328
+        },
+        {
+          "source": "東吳大學研究生獎助學金辦法.pdf",
+          "page": 1,
+          "similarity": 0.5150395949434735
+        }
+      ],
+      "retrieval_time_sec": 0.0859480838989839,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 6.787389500066638
+    },
+    {
+      "id": "t08",
+      "type": "unanswerable",
+      "question": "體育課免修的申請條件是什麼？",
+      "answer": "無法在文件中找到相關資訊。",
+      "rejected": true,
+      "retrieved_sources": [],
+      "retrieval_time_sec": 0.07066062500234693,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 0.0
+    },
+    {
+      "id": "t09",
+      "type": "unanswerable",
+      "question": "學校餐廳的衛生檢查多久進行一次？",
+      "answer": "無法在文件中找到相關資訊。",
+      "rejected": true,
+      "retrieved_sources": [],
+      "retrieval_time_sec": 0.08327629207633436,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 0.0
+    },
+    {
+      "id": "t10",
+      "type": "unanswerable",
+      "question": "雙主修和輔系的申請資格與學分規定是什麼？",
+      "answer": "雙主修和輔系的申請資格與學分規定如下：\n\n*   **修業期限：** 修業期限內，學業成績累計平均排名為各該班第一名 [來源 1]。\n*   **進修學士學位學生：** 前九學期有七學期以上，提前一年(含)以上畢業生前七學期有五學 期以上，每學期學業成績均名列各該班前三名 [來源 1]。\n*   **表現優異者：** 獲准修讀學、碩士一貫學程且四年級修讀碩士學分數符合學系 規定，表現優異者，每系一名 以上第一款第一、二、三目所提學業表現優秀者，由教務處依學生 在學期間學業成績核算推薦 [來源 1]。\n*   **輔系推薦：** 透過教務處推薦，推薦辦法由各學系自訂 [來源 1]。",
+      "rejected": false,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學優秀應屆畢業生選拔及獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.5508061127693119
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 2,
+          "similarity": 0.5464842075035417
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.5401791593147074
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 2,
+          "similarity": 0.5361580705435218
+        },
+        {
+          "source": "東吳大學碩博士班優秀新生獎勵辦法.pdf",
+          "page": 1,
+          "similarity": 0.533526002737398
+        }
+      ],
+      "retrieval_time_sec": 0.08321691700257361,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 6.943100208067335
+    },
+    {
+      "id": "t11",
+      "type": "unanswerable",
+      "question": "宿舍的網路費用一學期收多少錢？",
+      "answer": "無法在文件中找到相關資訊",
+      "rejected": true,
+      "retrieved_sources": [
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 1,
+          "similarity": 0.5511140082429196
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 2,
+          "similarity": 0.541353736699542
+        },
+        {
+          "source": "東吳大學校外學生宿舍輔導及管理辦法.pdf",
+          "page": 2,
+          "similarity": 0.5269008519277548
+        },
+        {
+          "source": "東吳大學學生會會費代收辦法.pdf",
+          "page": 1,
+          "similarity": 0.526551199328338
+        },
+        {
+          "source": "東吳大學端木愷校長獎學金實施要點.pdf",
+          "page": 1,
+          "similarity": 0.5208340725716761
+        }
+      ],
+      "retrieval_time_sec": 0.06741662498097867,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 3.6007022500270978
+    },
+    {
+      "id": "t12",
+      "type": "unanswerable",
+      "question": "校車的行駛路線和發車時刻表是什麼？",
+      "answer": "無法在文件中找到相關資訊。",
+      "rejected": true,
+      "retrieved_sources": [],
+      "retrieval_time_sec": 0.0711198749486357,
+      "rerank_time_sec": 0.0,
+      "generation_time_sec": 0.0
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{"id": "a01", "type": "answerable", "question": "大學部學生要符合什麼學業成績條件，才能以「學業優良」被選為優秀應屆畢業生？", "expected_sources": ["東吳大學優秀應屆畢業生選拔及獎勵辦法.pdf"], "answer_keypoints": ["修業期限內前七學期有五學期以上每學期名列該班前三名（法律學系為前九學期有七學期以上）", "或學業成績累計平均排名為該班第一名"]}
+{"id": "a02", "type": "answerable", "question": "優秀應屆畢業生的遴選共有哪幾種優秀表現類別？", "expected_sources": ["東吳大學優秀應屆畢業生選拔及獎勵辦法.pdf"], "answer_keypoints": ["學業優良", "服務優良", "品德優良", "特別貢獻"]}
+{"id": "a03", "type": "answerable", "question": "獲得績優導師獎可以得到什麼獎勵？", "expected_sources": ["東吳大學優良導師獎勵辦法.pdf"], "answer_keypoints": ["獎牌乙座", "獎金二萬元"]}
+{"id": "a04", "type": "answerable", "question": "熱心導師獎需要多少位導生連署推薦才能成案？", "expected_sources": ["東吳大學優良導師獎勵辦法.pdf"], "answer_keypoints": ["現屬或曾屬在學導生15人或三分之一以上共同連署推薦", "或由學系推薦"]}
+{"id": "a05", "type": "answerable", "question": "優良導師的推薦受理時間是每年的什麼時候？", "expected_sources": ["東吳大學優良導師獎勵辦法.pdf"], "answer_keypoints": ["每年4月15日至5月15日"]}
+{"id": "a06", "type": "answerable", "question": "哪些學生可以申請校內工讀？誰有優先權？", "expected_sources": ["東吳大學學生工讀助學實施辦法.pdf"], "answer_keypoints": ["學士班、進修學士班及碩士班學生可申請", "碩士在職專班、博士班除外", "經濟弱勢學生優先分配"]}
+{"id": "a07", "type": "answerable", "question": "校內工讀的時薪標準是如何規定的？", "expected_sources": ["東吳大學學生工讀助學實施辦法.pdf"], "answer_keypoints": ["每小時給付標準以不低於法定基本時薪為原則"]}
+{"id": "a08", "type": "answerable", "question": "工讀辦法中「經濟弱勢」的定義包含哪些身分？", "expected_sources": ["東吳大學學生工讀助學實施辦法.pdf"], "answer_keypoints": ["低收入戶學生", "失業家庭子女", "弱勢家庭子女", "家遭急難變故或家庭經濟困難者"]}
+{"id": "a09", "type": "answerable", "question": "學生會會費是什麼時候、以什麼方式收取的？", "expected_sources": ["東吳大學學生會會費代收辦法.pdf"], "answer_keypoints": ["每學年收取一次", "第一學期註冊時間由學校行政單位代收", "開學後未繳者逕向學生會繳交"]}
+{"id": "a10", "type": "answerable", "question": "已繳交的學生會會費可以退還嗎？", "expected_sources": ["東吳大學學生會會費代收辦法.pdf"], "answer_keypoints": ["不予退還", "但因休學、退學或其他原因喪失會籍者不在此限"]}
+{"id": "a11", "type": "answerable", "question": "清寒急難救助金每人次的救助金額是多少？", "expected_sources": ["東吳大學學生清寒急難救助金實施辦法.pdf"], "answer_keypoints": ["每人次一萬元至五萬元不等"]}
+{"id": "a12", "type": "answerable", "question": "申請清寒急難救助金需要繳交哪些文件？", "expected_sources": ["東吳大學學生清寒急難救助金實施辦法.pdf"], "answer_keypoints": ["申請表", "上學期成績單", "一個月內全戶戶籍謄本（僑外生免繳）", "全戶綜合所得稅所得資料清單及財產歸屬資料清單"]}
+{"id": "a13", "type": "answerable", "question": "什麼情況下學生可以申請急難救助金？", "expected_sources": ["東吳大學學生清寒急難救助金實施辦法.pdf"], "answer_keypoints": ["家境清寒無力負擔就學費用", "因傷病住院無力負擔醫療費用", "家庭突遭變故無力繼續就學", "其他偶發事件"]}
+{"id": "a14", "type": "answerable", "question": "學生獎懲委員會負責審議什麼樣的案件？", "expected_sources": ["東吳大學學生獎懲委員會組織章程.pdf"], "answer_keypoints": ["合於記大功或大過以上之學生獎懲建議案"]}
+{"id": "a15", "type": "answerable", "question": "學生獎懲委員會由幾位委員組成？主席由誰擔任？", "expected_sources": ["東吳大學學生獎懲委員會組織章程.pdf"], "answer_keypoints": ["委員十五人", "學生事務長為當然委員、召集人並擔任主席"]}
+{"id": "a16", "type": "answerable", "question": "學生獎懲委員會做成大功、大過以上的決議後，多久內要公告？還要通知誰？", "expected_sources": ["東吳大學學生獎懲委員會組織章程.pdf"], "answer_keypoints": ["經校長核定後七日內公告", "通知家長或監護人"]}
+{"id": "a17", "type": "answerable", "question": "在東吳大學成立一個新社團，需要多少人聯名發起？", "expected_sources": ["東吳大學學生社團組織及活動辦法.pdf"], "answer_keypoints": ["25人以上聯名發起"]}
+{"id": "a18", "type": "answerable", "question": "東吳大學的學生社團依性質分為哪幾類？", "expected_sources": ["東吳大學學生社團組織及活動辦法.pdf"], "answer_keypoints": ["公共類", "藝術類", "學術類", "體育類", "服務類", "聯誼類", "共6類"]}
+{"id": "a19", "type": "answerable", "question": "社團正、副負責人需要什麼資格？任期多長？", "expected_sources": ["東吳大學學生社團組織及活動辦法.pdf"], "answer_keypoints": ["須為本校學位生", "任期以1學期或1學年為原則", "需參與社團負責人培訓課程"]}
+{"id": "a20", "type": "answerable", "question": "社團有哪些情況會被停止運作、解散或議處？", "expected_sources": ["東吳大學學生社團組織及活動辦法.pdf"], "answer_keypoints": ["當屆任期內未曾舉辦活動", "所辦活動違反社團宗旨", "侵佔、損壞或浪費社團公共財物", "違反社團活動相關規定或學生獎懲規則"]}
+{"id": "a21", "type": "answerable", "question": "心理調適假每次最多可以請幾天？一學期上限是多少？", "expected_sources": ["東吳大學學生請假規則英文版.pdf"], "answer_keypoints": ["每次限一天", "每學期最多三天", "達兩天導師優先關懷、達三天以上健康暨諮商中心主動關懷"]}
+{"id": "a22", "type": "answerable", "question": "生理假每個月最多可以請幾天？需要證明文件嗎？", "expected_sources": ["東吳大學學生請假規則英文版.pdf"], "answer_keypoints": ["每月最多兩天", "不需要證明文件"]}
+{"id": "a23", "type": "answerable", "question": "學生請婚假最多幾天？", "expected_sources": ["東吳大學學生請假規則英文版.pdf"], "answer_keypoints": ["限七天", "需檢附證明文件"]}
+{"id": "a24", "type": "answerable", "question": "學期考試期間請假，補考申請要在什麼期限內提出？由誰審核？", "expected_sources": ["東吳大學學生請假規則英文版.pdf"], "answer_keypoints": ["考試後五個工作天內提出", "系主任審核加註意見", "教務處核准", "依行事曆補考日期補考一次"]}
+{"id": "a25", "type": "answerable", "question": "用偽造或變造的證明文件請假，會有什麼後果？", "expected_sources": ["東吳大學學生請假規則英文版.pdf"], "answer_keypoints": ["以曠課論", "並依情節輕重議處"]}
+{"id": "a26", "type": "answerable", "question": "以服務方式銷過，記小過一次需要服務幾小時？", "expected_sources": ["東吳大學學生銷過實施辦法.pdf"], "answer_keypoints": ["小過1次須校園服務30小時"]}
+{"id": "a27", "type": "answerable", "question": "什麼樣的懲處可以申請銷過？有什麼限制？", "expected_sources": ["東吳大學學生銷過實施辦法.pdf"], "answer_keypoints": ["受一大過以下之懲處且深具悔意者", "以服務方式銷過限懲處未達大過者", "同一事由再受懲處者不得申請"]}
+{"id": "a28", "type": "answerable", "question": "功過相抵銷過的折抵標準是什麼？", "expected_sources": ["東吳大學學生銷過實施辦法.pdf"], "answer_keypoints": ["嘉獎1次最高折抵申誡1次", "小功1次最高折抵小過1次", "大功1次最高折抵大過1次", "獎勵不得累計"]}
+{"id": "a29", "type": "answerable", "question": "大過的銷過案由誰核定？小過以下呢？", "expected_sources": ["東吳大學學生銷過實施辦法.pdf"], "answer_keypoints": ["大過之銷過案由校長核定", "小過以下由學生事務長核定"]}
+{"id": "a30", "type": "answerable", "question": "首次入住校外學生宿舍後，幾天內退宿可以全額退費？", "expected_sources": ["東吳大學校外學生宿舍輔導及管理辦法.pdf"], "answer_keypoints": ["獲核准進住日起5日內辦理退宿者全額退費", "第6日起除休退學因素外一律不退費"]}
+{"id": "a31", "type": "answerable", "question": "宿舍保證金在什麼條件下可以退還？", "expected_sources": ["東吳大學校外學生宿舍輔導及管理辦法.pdf"], "answer_keypoints": ["住宿期滿未損壞公物", "離宿前完成公物清點與環境清掃且檢查合格", "無息退還"]}
+{"id": "a32", "type": "answerable", "question": "住宿生違反哪些行為規範可能被勒令退宿？", "expected_sources": ["東吳大學校外學生宿舍輔導及管理辦法.pdf"], "answer_keypoints": ["私自轉讓住宿權", "留宿外人", "攜帶刀械槍彈等危險用品或違禁電器", "鬥毆、賭博、打麻將、飲酒滋事或吸毒", "干擾他人生活秩序"]}
+{"id": "a33", "type": "answerable", "question": "宿舍輔導或管理人員可以隨意進入學生寢室嗎？", "expected_sources": ["東吳大學校外學生宿舍輔導及管理辦法.pdf"], "answer_keypoints": ["未獲該寢室住宿生同意不得隨意私下進入", "執行職責或維護公共安全時經學生住宿中心主任同意會同幹部或住宿學生進入", "特殊危急狀況得逕自進入但事後需提報書面報告"]}
+{"id": "a34", "type": "answerable", "question": "獎助學金暨優秀學生甄選委員會由幾位委員組成？包含哪些代表？", "expected_sources": ["東吳大學獎助學金暨優秀學生甄選委員會組織章程.pdf"], "answer_keypoints": ["委員八人", "學生事務長為當然委員", "教師代表每學院一人", "學生代表一人"]}
+{"id": "a35", "type": "answerable", "question": "學生申請獎助學金，最多可以獲得幾項推薦？有哪些例外？", "expected_sources": ["東吳大學獎助學金申請審核辦法.pdf"], "answer_keypoints": ["推薦不得超過三項", "例外包含修讀學士學位優秀學生獎學金、自行向校外申請、各系推薦受領、有地區姓氏校友會等條件限制、有特殊身份限制之獎學金"]}
+{"id": "a36", "type": "answerable", "question": "研究生助學金分為哪三種？", "expected_sources": ["東吳大學研究生獎助學金辦法.pdf"], "answer_keypoints": ["教學助學金", "研究助學金", "行政助學金"]}
+{"id": "a37", "type": "answerable", "question": "研究生教學助學金的時薪，碩士生和博士生各是多少？", "expected_sources": ["東吳大學研究生獎助學金辦法.pdf"], "answer_keypoints": ["教學助學金碩士生每小時250元", "博士生每小時350元", "其他各類助學金碩士生200元、博士生300元"]}
+{"id": "a38", "type": "answerable", "question": "研究生獎助學金每學期發放幾個月？上下學期各是哪幾個月？", "expected_sources": ["東吳大學研究生獎助學金辦法.pdf"], "answer_keypoints": ["每學期以四個月計，每學年共八個月", "上學期十月至翌年一月", "下學期三月至六月"]}
+{"id": "a39", "type": "answerable", "question": "碩博士班新生入學考試成績優秀可以獲得什麼獎勵？第二學期還能繼續嗎？", "expected_sources": ["東吳大學碩博士班優秀新生獎勵辦法.pdf"], "answer_keypoints": ["免除第一學期學費", "第一學期學業成績總平均85分以上者第二學期學費亦得免除", "在職生、碩士在職專班除外"]}
+{"id": "a40", "type": "answerable", "question": "端木愷校長獎學金中，學測四科皆達滿級分的新生最高可以領多少獎學金？", "expected_sources": ["東吳大學端木愷校長獎學金實施要點.pdf"], "answer_keypoints": ["最高新臺幣240萬元", "平均於八學期發放", "全校獎勵共2人、超過則平均分配"]}
+{"id": "t01", "type": "unanswerable", "question": "原住民學生的學費減免額度是多少？", "reason": "語料中沒有學雜費減免辦法"}
+{"id": "t02", "type": "unanswerable", "question": "圖書館的書逾期歸還，罰款一天多少錢？", "reason": "語料中沒有圖書館規則"}
+{"id": "t03", "type": "unanswerable", "question": "校園內汽機車停車證的收費標準是什麼？", "reason": "語料中沒有停車管理辦法"}
+{"id": "t04", "type": "unanswerable", "question": "申請出國交換學生需要達到什麼語言檢定門檻？", "reason": "語料中沒有交換學生甄選辦法"}
+{"id": "t05", "type": "unanswerable", "question": "台灣大學的獎學金申請資格是什麼？", "reason": "語料為東吳大學法規，與台灣大學無關"}
+{"id": "t06", "type": "unanswerable", "question": "教師升等的著作審查標準是什麼？", "reason": "語料中沒有教師升等相關法規"}
+{"id": "t07", "type": "unanswerable", "question": "學士班畢業最低需要修滿多少學分？", "reason": "語料中沒有學則或畢業學分規定"}
+{"id": "t08", "type": "unanswerable", "question": "體育課免修的申請條件是什麼？", "reason": "語料中沒有體育課程相關規定"}
+{"id": "t09", "type": "unanswerable", "question": "學校餐廳的衛生檢查多久進行一次？", "reason": "語料中沒有餐廳衛生管理規定"}
+{"id": "t10", "type": "unanswerable", "question": "雙主修和輔系的申請資格與學分規定是什麼？", "reason": "語料中沒有雙主修輔系辦法"}
+{"id": "t11", "type": "unanswerable", "question": "宿舍的網路費用一學期收多少錢？", "reason": "宿舍辦法中沒有網路費用的規定"}
+{"id": "t12", "type": "unanswerable", "question": "校車的行駛路線和發車時刻表是什麼？", "reason": "語料中沒有校車相關規定"}
