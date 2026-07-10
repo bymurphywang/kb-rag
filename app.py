@@ -1,10 +1,11 @@
-"""Streamlit 介面：RAG 問答入口。"""
+"""Streamlit 介面：多輪對話式 RAG 問答入口。"""
 
 from __future__ import annotations
 
 import subprocess
 import sys
 from pathlib import Path
+from typing import Any
 
 import streamlit as st
 
@@ -14,14 +15,23 @@ SRC_DIR = PROJECT_ROOT / "src"
 if SRC_DIR.as_posix() not in sys.path:
     sys.path.insert(0, SRC_DIR.as_posix())
 
-from kb_rag.config import COLLECTION_NAME, PDF_DIR, RETRIEVAL_TOP_K
+from kb_rag.config import (
+    COLLECTION_NAME,
+    PDF_DIR,
+    RERANK_ENABLED,
+    RETRIEVAL_MODE,
+    RETRIEVAL_TOP_K,
+)
 from rag_engine import RAGEngine
+
+# 多輪對話時，送給問題改寫的歷史輪數上限（一問一答算兩則）
+MAX_HISTORY_MESSAGES = 6
 
 
 @st.cache_resource
-def get_engine(collection_name: str) -> RAGEngine:
-    """快取 RAG engine，避免每次互動重建連線。"""
-    return RAGEngine(collection_name=collection_name)
+def get_engine(collection_name: str, retrieval_mode: str) -> RAGEngine:
+    """快取 RAG engine，避免每次互動重建連線與 BM25 索引。"""
+    return RAGEngine(collection_name=collection_name, retrieval_mode=retrieval_mode)
 
 
 def list_pdf_files() -> list[Path]:
@@ -42,9 +52,38 @@ def rebuild_index() -> tuple[bool, str]:
     return result.returncode == 0, output.strip()
 
 
+def render_sources(message: dict[str, Any]) -> None:
+    """在助理訊息下方渲染可展開的來源區。"""
+    sources = message.get("sources") or []
+    chunks = message.get("retrieved_chunks") or []
+    if not sources:
+        return
+
+    for source in sources:
+        header = f"[來源 {source['source_id']}] {source['source']}（第 {source['page']} 頁）"
+        with st.expander(header, expanded=False):
+            st.caption(f"抽取方式：{source['extract_method']}")
+            related = [c for c in chunks if c["source_id"] == source["source_id"]]
+            if not related:
+                st.write("（無對應片段）")
+                continue
+            for idx, chunk in enumerate(related, start=1):
+                similarity = chunk.get("similarity")
+                score_text = f"{similarity:.6f}" if similarity is not None else "BM25 命中"
+                st.markdown(f"**片段 {idx}**（相似度：{score_text}）")
+                st.write(chunk["text"])
+
+    timings = message.get("timings")
+    if timings:
+        st.caption(
+            f"檢索 {timings['retrieval']:.2f}s ｜ 重排 {timings['rerank']:.2f}s ｜ "
+            f"生成 {timings['generation']:.2f}s"
+        )
+
+
 def main() -> None:
-    st.set_page_config(page_title="企業知識庫幫手", page_icon="📚", layout="wide")
-    st.title("📚 企業知識庫幫手（RAG）")
+    st.set_page_config(page_title="校園法規知識庫", page_icon="📚", layout="wide")
+    st.title("📚 校園法規知識庫問答（RAG）")
 
     with st.sidebar:
         st.header("設定")
@@ -59,9 +98,20 @@ def main() -> None:
 
         use_rerank = st.checkbox(
             "啟用 LLM 重排序（rerank）",
-            value=True,
-            help="先檢索較多候選，再用 gemma3:4b 依相關度重排，取前 top-k 段。",
+            value=RERANK_ENABLED,
+            help="先檢索較多候選，再用 LLM 依相關度重排，取前 top-k 段。",
         )
+
+        retrieval_mode = st.selectbox(
+            "檢索模式",
+            options=["hybrid", "vector"],
+            index=0 if RETRIEVAL_MODE == "hybrid" else 1,
+            help="hybrid = 向量 + BM25 關鍵字（RRF 融合）；vector = 純向量",
+        )
+
+        if st.button("清除對話", use_container_width=True):
+            st.session_state.messages = []
+            st.rerun()
 
         st.subheader("文件清單")
         pdf_files = list_pdf_files()
@@ -76,56 +126,67 @@ def main() -> None:
                 ok, output = rebuild_index()
             if ok:
                 st.success("重建索引完成")
-                # 重建後清除 engine cache，確保下一次查詢拿到最新索引
+                # 重建後清除 engine cache，確保下一次查詢拿到最新索引與 BM25
                 get_engine.clear()
             else:
                 st.error("重建索引失敗")
             with st.expander("查看重建輸出", expanded=not ok):
                 st.code(output or "(無輸出)", language="text")
 
-    st.subheader("問題輸入")
-    query = st.text_area(
-        "請輸入你的問題",
-        placeholder="例如：這份作業的功能需求有哪些？",
-        height=120,
-    )
+    # 渲染歷史對話
+    if "messages" not in st.session_state:
+        st.session_state.messages = []
+    for message in st.session_state.messages:
+        with st.chat_message(message["role"]):
+            st.write(message["content"])
+            if message["role"] == "assistant":
+                render_sources(message)
 
-    if st.button("送出問題", use_container_width=True):
-        if not query.strip():
-            st.warning("請先輸入問題。")
-            return
+    query = st.chat_input("輸入你的問題，例如：研究生獎助學金的申請資格與金額是什麼？")
+    if not query:
+        return
 
-        engine = get_engine(COLLECTION_NAME)
-        with st.spinner("檢索與生成中..."):
-            result = engine.answer(query=query, k=top_k, rerank=use_rerank)
+    st.session_state.messages.append({"role": "user", "content": query})
+    with st.chat_message("user"):
+        st.write(query)
 
-        st.subheader("回答")
-        st.write(result["answer"])
+    engine = get_engine(COLLECTION_NAME, retrieval_mode)
 
-        col1, col2, col3 = st.columns(3)
-        col1.metric("檢索耗時", f"{result['retrieval_time_sec']:.3f} 秒")
-        col2.metric("重排耗時", f"{result['rerank_time_sec']:.3f} 秒")
-        col3.metric("生成耗時", f"{result['generation_time_sec']:.3f} 秒")
+    # 多輪對話：把追問改寫成獨立問題再檢索（condense-question 策略）
+    history = [
+        (m["role"], m["content"])
+        for m in st.session_state.messages[:-1][-MAX_HISTORY_MESSAGES:]
+    ]
 
-        st.subheader("來源區")
-        if not result["sources"]:
-            st.info("目前沒有可顯示的來源。")
-        else:
-            for source in result["sources"]:
-                header = f"[來源 {source['source_id']}] {source['source']}（第 {source['page']} 頁）"
-                with st.expander(header, expanded=False):
-                    st.caption(f"抽取方式：{source['extract_method']}")
-                    related_chunks = [
-                        c for c in result["retrieved_chunks"] if c["source_id"] == source["source_id"]
-                    ]
-                    if not related_chunks:
-                        st.write("（無對應片段）")
-                        continue
-                    for idx, chunk in enumerate(related_chunks, start=1):
-                        similarity = chunk.get("similarity")
-                        score_text = f"{similarity:.6f}" if similarity is not None else "N/A"
-                        st.markdown(f"**片段 {idx}**（相似度：{score_text}）")
-                        st.write(chunk["text"])
+    with st.chat_message("assistant"):
+        result_holder: dict[str, Any] = {}
+
+        def _delta_stream():
+            for event in engine.answer_stream(
+                query=query, k=top_k, rerank=use_rerank, history=history
+            ):
+                if event["type"] == "delta":
+                    yield event["text"]
+                elif event["type"] == "result":
+                    result_holder.update(event["result"])
+
+        with st.spinner("檢索中..."):
+            answer_text = st.write_stream(_delta_stream)
+
+        assistant_message: dict[str, Any] = {
+            "role": "assistant",
+            "content": str(answer_text),
+            "sources": result_holder.get("sources", []),
+            "retrieved_chunks": result_holder.get("retrieved_chunks", []),
+            "timings": {
+                "retrieval": result_holder.get("retrieval_time_sec", 0.0),
+                "rerank": result_holder.get("rerank_time_sec", 0.0),
+                "generation": result_holder.get("generation_time_sec", 0.0),
+            },
+        }
+        render_sources(assistant_message)
+
+    st.session_state.messages.append(assistant_message)
 
 
 if __name__ == "__main__":
